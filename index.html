@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio 48 | Laser, Skin &amp; Nail Care in Blairgowrie, Randburg</title>
+<meta name="description" content="Studio 48 at 48 Sussex Rd, Blairgowrie / Randburg, Johannesburg 2193. Carbon laser facials, DermaFix skin care, laser hair removal and manicures. Book on Booksy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F7F6; --card:#EBF0EE; --ink:#171E1C; --ink2:#2A3532; --sage:#3F6E61; --sage2:#2C5248; --bronze:#B88B4A; --mist:#E3ECE9;
+  --muted:#5B6764; --line:#D5DDDA;
+  --f-head:"Fraunces","Georgia","Times New Roman",serif;
+  --f-body:"Manrope","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:hidden}
+body,button,input{overflow-wrap:break-word}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;height:auto;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16.5px;line-height:1.6;-webkit-text-size-adjust:100%}
+svg{display:block;width:100%;height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding-left:22px;padding-right:22px}
+h1,h2,h3{font-family:var(--f-head);font-weight:600;margin:0;line-height:1.06;color:var(--ink);overflow-wrap:break-word}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+.eyebrow{font-weight:800;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
+
+.btn{display:inline-block;max-width:100%;font-family:var(--f-body);font-weight:700;font-size:.95rem;text-decoration:none;text-align:center;padding:14px 26px;border-radius:10px;background:var(--ink);color:#fff;border:2px solid var(--ink);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.btn:hover{background:var(--ink2);border-color:var(--ink2)}
+.btn.alt{background:transparent;color:var(--ink)}
+.btn.alt:hover{background:var(--ink);color:#fff}
+.btn.sage{background:var(--sage);border-color:var(--sage)}
+.btn.sage:hover{background:var(--sage2);border-color:var(--sage2)}
+.btns .btn{margin:0 10px 12px 0}
+
+.concept{background:var(--sage2);color:var(--mist);font-size:.78rem;text-align:center;padding:8px 14px;line-height:1.4}
+.concept b{color:#fff}
+
+header.top{background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{padding-top:16px;padding-bottom:16px;overflow:hidden}
+.logo{float:left;display:block;text-decoration:none;color:var(--ink);font-family:var(--f-head);font-weight:600;font-size:1.9rem;line-height:1.05}
+.logo small{display:block;font-family:var(--f-body);font-weight:800;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sage);margin-top:7px;line-height:1.4}
+.hnav{float:right;padding-top:6px}
+.hnav a{display:inline-block;margin-left:24px;font-weight:600;font-size:.93rem;text-decoration:none;color:var(--muted)}
+.hnav a:hover{color:var(--ink)}
+.hnav a.cta{background:var(--ink);color:#fff;padding:10px 22px;border-radius:10px;font-weight:700}
+.hnav a.cta:hover{background:var(--ink2)}
+
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-150px;top:-70px;width:460px;height:460px;border-radius:50%;background:var(--mist);opacity:.8}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:start;padding-top:54px;padding-bottom:62px}
+.hero .copy{min-width:0}
+.badges{margin:0 0 14px;padding:0;list-style:none}
+.badges li{display:inline-block;margin:0 8px 8px 0;max-width:100%}
+.badge{display:inline-block;max-width:100%;padding:8px 15px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:.83rem;font-weight:700;line-height:1.35}
+.badge.hl{background:var(--mist);border-color:var(--sage)}
+.pills{margin:0 0 22px;padding:0;list-style:none}
+.pills li{display:inline-block;margin:0 6px 6px 0;max-width:100%;padding:5px 12px;border-radius:999px;background:var(--card);font-size:.78rem;font-weight:700;color:var(--sage2);line-height:1.35}
+.hero h1{font-size:clamp(2.8rem,8.4vw,5.6rem);line-height:.98}
+.hero h1 em{color:var(--sage)}
+.hero p.lede{font-size:1.1rem;color:var(--muted);max-width:32em;margin:22px 0 28px}
+.snap{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--bronze);border-radius:16px;padding:26px 24px 20px;min-width:0;margin-top:46px}
+.snap h2{font-size:1.6rem}
+.snap dl{margin:16px 0 0}
+.snap .r{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line);align-items:baseline}
+.snap dt{font-weight:800;font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;color:var(--sage)}
+.snap dd{margin:0;font-size:.95rem;line-height:1.45;min-width:0;overflow-wrap:break-word}
+
+section.block{padding-top:54px;padding-bottom:16px}
+.sh{max-width:680px;margin-bottom:28px}
+.sh h2{font-size:clamp(2.1rem,5.6vw,3.3rem);margin-top:10px}
+.sh p{margin:14px 0 0;color:var(--muted)}
+
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0;padding:0;list-style:none}
+.slot{min-width:0;border:2px dashed #BFCDC8;border-radius:18px;background:var(--card);padding:22px 16px 18px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.slot .ic{width:44px;color:var(--sage);margin:6px 0 12px}
+.slot .tag{display:inline-block;max-width:100%;font-size:.64rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--mist);color:var(--sage2);line-height:1.3;margin-bottom:10px}
+.slot h3{font-size:1.15rem;margin-bottom:6px}
+.slot p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.45}
+.slot .soon{margin-top:12px;font-size:.72rem;font-weight:700;color:var(--muted);letter-spacing:.06em}
+.galnote{margin:16px 2px 0;color:var(--muted);font-size:.93rem}
+
+.tools{position:sticky;top:0;z-index:20;scroll-margin-top:8px;background:var(--bg);padding:10px 0 12px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;margin:0 0 6px;list-style:none;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.cats::-webkit-scrollbar{display:none}
+.cats li{flex:0 0 auto}
+.cats button{font-family:var(--f-body);font-weight:700;font-size:.86rem;white-space:nowrap;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.cats button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.find{display:block;width:100%;font-family:var(--f-body);font-size:1rem;padding:12px 16px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.find::placeholder{color:#8A9693}
+
+.grp{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:12px;min-width:0}
+.grp[hidden]{display:none}
+.row .pr{white-space:normal;max-width:145px}
+.row .bk{min-height:44px;display:inline-flex;align-items:center;padding:4px 2px}
+.grp summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px}
+.grp summary::-webkit-details-marker{display:none}
+.grp summary::after{content:"+";font-family:var(--f-body);font-weight:700;font-size:1.4rem;line-height:1;color:var(--sage)}
+.grp[open] summary::after{content:"−"}
+.gt{flex:1 1 0;min-width:0;font-family:var(--f-head);font-weight:600;font-size:1.35rem;line-height:1.15;overflow-wrap:break-word}
+.cnt{flex:0 0 auto;font-size:.76rem;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--mist);color:var(--sage2)}
+.rows{list-style:none;margin:0;padding:0 20px 8px}
+.row{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}
+.row[hidden]{display:none}
+.row .nm{min-width:0;font-weight:700;font-size:1rem;line-height:1.35;overflow-wrap:break-word}
+.row .nm small{display:block;font-weight:500;color:var(--muted);font-size:.85rem;margin-top:2px;line-height:1.45}
+.row .pr{font-family:var(--f-head);font-weight:600;font-size:1.3rem;line-height:1.1;color:var(--sage2);white-space:nowrap;text-align:right}
+.row .pr.sm{font-family:var(--f-body);font-weight:700;font-size:.82rem;color:var(--muted)}
+.row .bk{grid-column:2;justify-self:end;font-weight:800;font-size:.82rem;text-decoration:none;border-bottom:2px solid var(--bronze);color:var(--ink)}
+.row .bk:hover{color:var(--sage)}
+.none{display:none;padding:18px 4px;color:var(--muted)}
+.front{margin-top:16px;border:1px dashed var(--sage);border-radius:12px;padding:15px 18px;color:var(--muted);font-size:.95rem;line-height:1.5;background:#fff}
+.front b{color:var(--ink)}
+
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--sage);border-radius:16px;padding:26px 22px;min-width:0}
+.tc .n{font-family:var(--f-head);font-size:2rem;line-height:1;color:var(--bronze)}
+.tc h3{font-size:1.35rem;margin:10px 0 8px}
+.tc p{margin:0;color:var(--muted);font-size:.96rem}
+.assess{margin-top:16px;background:var(--sage2);color:#fff;border-radius:18px;padding:clamp(24px,4vw,38px);display:grid;grid-template-columns:1fr auto;gap:16px 28px;align-items:center;border-left:8px solid var(--bronze)}
+.assess>div{min-width:0}
+.assess .eyebrow{color:#CFE0DA}
+.assess h2{color:#fff;font-size:clamp(1.7rem,4.6vw,2.6rem);margin:8px 0 8px}
+.assess p{margin:0;color:#DCE9E5;max-width:36em}
+.assess .btn{background:#fff;color:var(--ink);border-color:#fff}
+.assess .btn:hover{background:var(--mist);border-color:var(--mist)}
+
+section.visit{padding-top:54px;padding-bottom:64px}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel{border-radius:18px;padding:clamp(24px,4vw,40px);min-width:0}
+.panel.a{background:var(--ink);color:#fff;border-top:5px solid var(--bronze)}
+.panel.b{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--sage)}
+.panel h2{font-size:clamp(1.8rem,4.6vw,2.7rem);margin:10px 0 18px}
+.panel.a h2{color:#fff}
+.panel.a .eyebrow{color:var(--bronze)}
+.addr{font-family:var(--f-head);font-weight:600;font-size:clamp(1.5rem,4vw,2rem);line-height:1.16;overflow-wrap:break-word}
+.addr span{display:block;color:#CBD5D2}
+.area{margin:10px 0 22px;color:#CBD5D2;font-size:.94rem}
+.panel.a .btn{background:var(--bronze);border-color:var(--bronze);color:var(--ink)}
+.panel.a .btn:hover{background:#D3AC70;border-color:#D3AC70}
+.panel.a .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.panel.a .btn.alt:hover{background:#fff;color:var(--ink)}
+.panel .btns{margin:0}
+.hrs{margin:0 0 16px;padding:0;list-style:none}
+.hrs li{padding:12px 0;border-bottom:1px solid var(--line);font-size:.98rem;line-height:1.45}
+.hrs li b{display:block}
+.hrs li span{color:var(--muted)}
+.hnote{margin:0 0 20px;padding:14px 16px;background:var(--bg);border-left:4px solid var(--sage);border-radius:0 10px 10px 0;font-size:.94rem;line-height:1.5}
+
+footer{border-top:1px solid var(--line);color:var(--muted);padding:28px 0 36px;font-size:.88rem;text-align:center;line-height:1.5}
+footer b{color:var(--ink)}
+footer p{margin:5px 0}
+.mbar{display:none}
+
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;gap:28px}
+  .snap{margin-top:0}
+  .trust,.vgrid,.assess{grid-template-columns:1fr}
+  .hnav a:not(.cta){display:none}
+}
+@media (max-width:720px){
+  body{padding-bottom:80px}
+  .hnav{display:none}
+  .logo{float:none;text-align:center}
+  .hero::before{width:320px;height:320px;right:-160px}
+  .hero .wrap{padding-top:32px;padding-bottom:42px}
+  .gal{grid-template-columns:1fr 1fr;gap:12px}
+  .mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--bg);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));font-size:0;white-space:nowrap}
+  .mbar a{display:inline-block;width:calc(50% - 5px);margin:0 5px 0 0;font-size:.92rem;padding:13px 6px}
+  .mbar a+a{margin:0 0 0 5px}
+}
+@media (max-width:440px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .logo{font-size:1.7rem}
+  .logo small{letter-spacing:.14em;font-size:.57rem;margin-top:7px}
+  .badge{font-size:.78rem;padding:7px 12px}
+  .btns .btn{display:block;margin-right:0}
+  .snap{padding:22px 18px 16px}
+  .snap .r{grid-template-columns:68px 1fr;gap:8px}
+  .slot{padding:18px 10px 14px;border-radius:16px}
+  .slot .ic{width:36px;margin:2px 0 10px}
+  .slot h3{font-size:1rem}
+  .slot p{font-size:.8rem}
+  .slot .tag{font-size:.58rem;letter-spacing:.08em;padding:4px 8px}
+  .grp summary{padding:16px 16px}
+  .gt{font-size:1.2rem}
+  .rows{padding:0 16px 6px}
+  .row .pr{font-size:1.15rem}
+  .tc{padding:22px 18px}
+  .assess{padding:24px 18px;border-left-width:6px}
+  .panel{padding:26px 18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept preview by <b>Senzo Phahlane</b> for Studio 48. Not the studio's official website.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Studio 48<small>Laser · Skin · Nails · Blairgowrie</small></a>
+    <nav class="hnav" aria-label="Main">
+      <a href="#work">Our work</a>
+      <a href="#services">Treatments</a>
+      <a href="#trust">Standards</a>
+      <a href="#visit">Visit</a>
+      <a class="cta" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <ul class="badges">
+          <li><span class="badge hl">Book online on Booksy</span></li>
+          <li><span class="badge">48 Sussex Rd · Blairgowrie / Randburg 2193</span></li>
+        </ul>
+        <ul class="pills"><li>Laser</li><li>Skin Aesthetics</li><li>Nail Care</li></ul>
+        <h1>Clinical care, <em>beautifully</em> done.</h1>
+        <p class="lede">A Blairgowrie beauty studio offering <strong>lash extensions, skin treatments, nails, brows, laser hair removal and more</strong>.</p>
+        <div class="btns">
+          <a class="btn sage" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+          <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=48+Sussex+Rd+Blairgowrie+Randburg+2193+Johannesburg" target="_blank" rel="noopener noreferrer">Get directions</a>
+        </div>
+      </div>
+      <aside class="snap" aria-label="Clinic snapshot">
+        <h2>Clinic snapshot</h2>
+        <dl>
+          <div class="r"><dt>Where</dt><dd><b>48 Sussex Rd</b><br>Blairgowrie / Randburg, 2193</dd></div>
+          <div class="r"><dt>Menu</dt><dd>Lash extensions, skincare, brows, nails, laser hair and aesthetic treatments</dd></div>
+          <div class="r"><dt>Start</dt><dd>Treatments and prices shown below</dd></div>
+          <div class="r"><dt>Booking</dt><dd>Live slots on Booksy</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <div class="wrap">
+      <div class="sh">
+        <div class="eyebrow">Our work, clinic &amp; products</div>
+        <h2>See the studio.</h2>
+        <p>Six frames, ready for your real photos.</p>
+      </div>
+      <ul class="gal"><li class="slot"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6l3.5 10.5L38 20l-10.5 3.5L24 34l-3.5-10.5L10 20l10.5-3.5z"/><path d="M37 32l1.6 4.4L43 38l-4.4 1.6L37 44l-1.6-4.4L31 38l4.4-1.6z"/></svg><span class="tag">DermaFix</span><h3>DermaFix Skin Treatments</h3><p>Clinical facials and skin clarity protocols</p><span class="soon">Photo coming soon</span></li><li class="slot"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="34" height="34" rx="9"/><path d="M24 15v18M15 24h18"/></svg><span class="tag">Carbon Laser</span><h3>Carbon Laser &amp; Aesthetics</h3><p>Non-invasive laser rejuvenation sessions</p><span class="soon">Photo coming soon</span></li><li class="slot"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="34" height="34" rx="9"/><path d="M24 15v18M15 24h18"/></svg><span class="tag">Laser Hair Removal</span><h3>Laser Hair Removal</h3><p>Precision assessments and targeted sessions</p><span class="soon">Photo coming soon</span></li><li class="slot"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6l3.5 10.5L38 20l-10.5 3.5L24 34l-3.5-10.5L10 20l10.5-3.5z"/><path d="M37 32l1.6 4.4L43 38l-4.4 1.6L37 44l-1.6-4.4L31 38l4.4-1.6z"/></svg><span class="tag">Nail Care</span><h3>Nail Care &amp; Manicures</h3><p>Classic and gel nail bar finishes</p><span class="soon">Photo coming soon</span></li><li class="slot"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6l3.5 10.5L38 20l-10.5 3.5L24 34l-3.5-10.5L10 20l10.5-3.5z"/><path d="M37 32l1.6 4.4L43 38l-4.4 1.6L37 44l-1.6-4.4L31 38l4.4-1.6z"/></svg><span class="tag">Skincare</span><h3>Clinical Skincare &amp; Products</h3><p>DermaFix and salon-grade product shelf</p><span class="soon">Photo coming soon</span></li><li class="slot"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="34" height="34" rx="9"/><path d="M24 15v18M15 24h18"/></svg><span class="tag">The Clinic</span><h3>Inside 48 Sussex Rd</h3><p>Blairgowrie / Randburg treatment rooms</p><span class="soon">Photo coming soon</span></li></ul>
+      <p class="galnote">These frames are placeholders. Once you approve the site, your own photos go here.</p>
+    </div>
+  </section>
+
+  <section class="block" id="services">
+    <div class="wrap">
+      <div class="sh">
+        <div class="eyebrow">Treatment menu</div>
+        <h2>Find your treatment.</h2>
+        <p>Browse the services and prices listed on Studio 48’s Booksy menu. Filter by treatment or search by name.</p>
+      </div>
+      <div class="tools">
+        <ul class="cats" id="cats">
+          <li><button type="button" data-f="all" aria-pressed="true">All Treatments</button></li>
+          <li><button type="button" data-f="popular" aria-pressed="false">Popular Services</button></li>
+          <li><button type="button" data-f="nails" aria-pressed="false">Nails &amp; Gel</button></li>
+          <li><button type="button" data-f="lashes" aria-pressed="false">Lashes</button></li>
+          <li><button type="button" data-f="skin" aria-pressed="false">Skincare</button></li>
+          <li><button type="button" data-f="brows" aria-pressed="false">Brows</button></li>
+          <li><button type="button" data-f="tattoo" aria-pressed="false">Tattoo Removal</button></li>
+          <li><button type="button" data-f="ladies" aria-pressed="false">Laser – Ladies</button></li>
+          <li><button type="button" data-f="gents" aria-pressed="false">Laser – Gents</button></li>
+          <li><button type="button" data-f="epil" aria-pressed="false">Epilfree</button></li>
+          <li><button type="button" data-f="wax" aria-pressed="false">Waxing</button></li>
+          <li><button type="button" data-f="botox" aria-pressed="false">Botulinum Toxin</button></li>
+        </ul>
+        <input class="find" id="find" type="search" placeholder="Filter treatments..." aria-label="Filter treatments" autocomplete="off">
+      </div>
+      <div id="menu">
+<details class="grp" data-cat="popular" open><summary><span class="gt">Popular Services</span><span class="cnt" data-total="3">3</span></summary><ul class="rows"><li class="row" data-cat="popular"><span class="nm">Brow Tint<small>15min</small></span><span class="pr">R90</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="popular"><span class="nm">Brow Shape<small>15min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="popular"><span class="nm">Lash Lift and Tint<small>1h</small></span><span class="pr">R600</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="nails"><summary><span class="gt">Nails, Manicures &amp; Gel Add-Ons</span><span class="cnt" data-total="20">20</span></summary><ul class="rows"><li class="row" data-cat="nails"><span class="nm">Basic Manicure (no polish)<small>45min · Nail shaping, cuticle care and maintenance</small></span><span class="pr">R180</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Classic Manicure with Nail Polish<small>1h 15min</small></span><span class="pr">R220</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Gel Manicure<small>1h</small></span><span class="pr">R250</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Spa Manicure<small>1h 30min</small></span><span class="pr">R280</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Basic Pedicure (no polish)<small>1h</small></span><span class="pr">R200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Classic Pedicure with Nail Polish<small>1h 15min</small></span><span class="pr">R240</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Gel Pedicure<small>1h 15min</small></span><span class="pr">R280</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Spa Pedicure<small>1h 30min</small></span><span class="pr">R320</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Rubber Base Overlay<small>2h</small></span><span class="pr">R280</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">BIAB Overlay<small>2h</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">BIAB 2 week Refill<small>1h 45min · Existing BIAB sets</small></span><span class="pr">R250</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">BIAB 3 week Refill<small>2h · Existing BIAB sets</small></span><span class="pr">R280</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Structured Gel Nails<small>2h 30min</small></span><span class="pr">R380</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Structure Gel 2 week Refill<small>2h · Existing structure gel sets</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Structure Gel 3 week Refill<small>2h 15min · Existing structure gel sets</small></span><span class="pr">R350</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Full Set with Tips<small>2h 30min</small></span><span class="pr">R400</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Removal with New Set<small>1h</small></span><span class="pr">R70</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Removal Only<small>1h</small></span><span class="pr">R100</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Men's Manicure<small>45min</small></span><span class="pr">R180</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="nails"><span class="nm">Men's Pedicure<small>1h</small></span><span class="pr">R200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="lashes"><summary><span class="gt">Classic Lash Extensions</span><span class="cnt" data-total="3">3</span></summary><ul class="rows"><li class="row" data-cat="lashes"><span class="nm">New Set of Classic Lash Extensions<small>2h</small></span><span class="pr">R660</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Classic 2-week fill<small>1h 15min · At least 60% extensions remaining; Studio 48 work only</small></span><span class="pr">R390</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Classic 3-week fill<small>1h 30min · At least 50% extensions remaining; Studio 48 work only</small></span><span class="pr">R490</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="lashes"><summary><span class="gt">Wet Look Lash Extensions</span><span class="cnt" data-total="3">3</span></summary><ul class="rows"><li class="row" data-cat="lashes"><span class="nm">New Set of Wet Look Lash Extensions<small>2h</small></span><span class="pr">R700</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Wet Look 2-week fill<small>1h 15min · At least 60% extensions remaining; Studio 48 work only</small></span><span class="pr">R450</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Wet Look 3-week fill<small>1h 30min · At least 50% extensions remaining; Studio 48 work only</small></span><span class="pr">R550</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="lashes"><summary><span class="gt">Hybrid Lash Extensions</span><span class="cnt" data-total="6">6</span></summary><ul class="rows"><li class="row" data-cat="lashes"><span class="nm">New Set of Hybrid Lash Extensions<small>2h</small></span><span class="pr">R840</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Hybrid 2-week fill<small>1h 15min · At least 60% extensions remaining; Studio 48 work only</small></span><span class="pr">R520</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Hybrid 3-week fill<small>1h 30min · At least 50% extensions remaining; Studio 48 work only</small></span><span class="pr">R620</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">New Set of Light Hybrid Lash Extensions<small>2h</small></span><span class="pr">R780</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Light Hybrid 2-week fill<small>1h 15min · At least 60% extensions remaining; Studio 48 work only</small></span><span class="pr">R470</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Light Hybrid 3-week fill<small>1h 30min · At least 50% extensions remaining; Studio 48 work only</small></span><span class="pr">R570</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="lashes"><summary><span class="gt">Volume Lash Extensions</span><span class="cnt" data-total="6">6</span></summary><ul class="rows"><li class="row" data-cat="lashes"><span class="nm">New Set of Volume Lash Extensions<small>2h</small></span><span class="pr">R900</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Volume 2-week fill<small>1h 15min · At least 60% extensions remaining; Studio 48 work only</small></span><span class="pr">R600</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Volume 3-week fill<small>1h 30min · At least 50% extensions remaining; Studio 48 work only</small></span><span class="pr">R700</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">New Set of Light Volume Lash Extensions<small>2h</small></span><span class="pr">R860</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Light Volume 2-week fill<small>1h 15min · At least 60% extensions remaining; Studio 48 work only</small></span><span class="pr">R500</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Light Volume 3-week fill<small>1h 30min · At least 50% extensions remaining; Studio 48 work only</small></span><span class="pr">R600</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="lashes"><summary><span class="gt">Lashes</span><span class="cnt" data-total="4">4</span></summary><ul class="rows"><li class="row" data-cat="lashes"><span class="nm">Lash Tint<small>15min</small></span><span class="pr">R140</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Lash Lift and Tint<small>1h</small></span><span class="pr">R600</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Lash Extension Soak Off<small>45min</small></span><span class="pr">R180</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="lashes"><span class="nm">Lash Extensions - patch test<small>15min · Patch test and new set must be booked on different days</small></span><span class="pr">Free</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="skin"><summary><span class="gt">Skincare &amp; Facials</span><span class="cnt" data-total="21">21</span></summary><ul class="rows"><li class="row" data-cat="skin"><span class="nm">Carbon Laser Facial<small>1h · Recommended every 3–4 weeks; minimum 4 sessions suggested by the studio</small></span><span class="pr">R850</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">Dermaplaning Facial<small>45min</small></span><span class="pr">R660</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">Microneedling - Face only<small>45min</small></span><span class="pr">R900</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">Microneedling - Face and Neck<small>1h</small></span><span class="pr">R1 000</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">Microneedling - Face, Neck and Decollete<small>1h 15min</small></span><span class="pr">R1 200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">Microneedling - small body area<small>15min</small></span><span class="pr">R550</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">Microneedling - multiple small areas<small>30min</small></span><span class="pr">R950</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">Microneedling - Full Arms (Both)<small>45min</small></span><span class="pr">R1 600</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">Microneedling - Hands (Both)<small>30min</small></span><span class="pr">R900</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix C-Glow Facial<small>45min</small></span><span class="pr">R490</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix Beta Acne Facial<small>1h</small></span><span class="pr">R550</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix Pro-Bright Facial<small>30min</small></span><span class="pr">R630</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix Kickstart Facial<small>1h</small></span><span class="pr">R630</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix Skin Quencher Facial<small>1h</small></span><span class="pr">R640</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix Texture Boost Facial<small>1h</small></span><span class="pr">R680</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix Vitamin A Boost Facial<small>1h 15min</small></span><span class="pr">R880</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix DermaBright Mini Peel<small>45min</small></span><span class="pr">R550</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix ClariFine Beta+ Booster Peel<small>45min</small></span><span class="pr">R550</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix Beta+ Gel Peel<small>45min</small></span><span class="pr">R670</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix DermaPeel<small>1h</small></span><span class="pr">R950</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="skin"><span class="nm">DermaFix Enzyme Masque<small>45min · Book 6–10 days after a peel, as specified by the studio</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="brows"><summary><span class="gt">Brows</span><span class="cnt" data-total="3">3</span></summary><ul class="rows"><li class="row" data-cat="brows"><span class="nm">Brow Lamination and Tint<small>45min</small></span><span class="pr">R550</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="brows"><span class="nm">Brow Shape<small>15min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="brows"><span class="nm">Brow Tint<small>15min</small></span><span class="pr">R90</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="tattoo"><summary><span class="gt">Laser Tattoo Removal</span><span class="cnt" data-total="10">10</span></summary><ul class="rows"><li class="row" data-cat="tattoo"><span class="nm">Laser Tattoo Removal Assessment<small>30min · Required for first-time clients; fee redeemable toward first treatment</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">PMU Brows Laser Tattoo Removal<small>30min</small></span><span class="pr">R650</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">PMU Eyeliner Laser Tattoo Removal<small>45min</small></span><span class="pr">R750</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">Tiny Tattoo Removal (0–5cm)<small>15min</small></span><span class="pr">R450</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">Small Tattoo Removal (6–10cm)<small>15min</small></span><span class="pr">R800</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">Medium Tattoo Removal (11–20cm)<small>30min</small></span><span class="pr">R1 200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">Large Tattoo Removal (21–30cm)<small>45min</small></span><span class="pr">R1 800</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">Extra Large Tattoo Removal (31–40cm)<small>45min</small></span><span class="pr">R2 500</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">XXL Tattoo Removal (41–50cm)<small>1h</small></span><span class="pr">R3 200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="tattoo"><span class="nm">XXXL Tattoo Removal (51–60cm)<small>1h 15min</small></span><span class="pr">R4 000</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="ladies"><summary><span class="gt">Laser Hair Removal – Ladies</span><span class="cnt" data-total="22">22</span></summary><ul class="rows"><li class="row" data-cat="ladies"><span class="nm">Laser Hair Removal Assessment<small>30min · Required for first-time clients; fee redeemable toward first session</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Bikini Line<small>15min</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Brazilian Strip<small>20min</small></span><span class="pr">R350</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Hollywood<small>30min</small></span><span class="pr">R400</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Stomach Line<small>10min</small></span><span class="pr">R270</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Underarms<small>15min</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Full Arms<small>20min</small></span><span class="pr">R750</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Half Arms<small>15min</small></span><span class="pr">R450</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Full Leg<small>1h</small></span><span class="pr">R1 100</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">3/4 Legs<small>45min</small></span><span class="pr">R1 000</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Half Leg<small>30min</small></span><span class="pr">R900</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Full-Face<small>20min</small></span><span class="pr">R600</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Half Face<small>15min</small></span><span class="pr">R400</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Upper or Lower Lip<small>10min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Upper &amp; Lower Lip<small>15min</small></span><span class="pr">R250</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Cheeks<small>10min</small></span><span class="pr">R250</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Chin<small>10min</small></span><span class="pr">R200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Jawline<small>15min</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Forehead<small>10min</small></span><span class="pr">R200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Unibrow<small>10min</small></span><span class="pr">R100</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Front of Neck<small>15min</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="ladies"><span class="nm">Full Neck<small>20min</small></span><span class="pr">R400</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="gents"><summary><span class="gt">Laser Hair Removal – Gents</span><span class="cnt" data-total="18">18</span></summary><ul class="rows"><li class="row" data-cat="gents"><span class="nm">Laser Hair Removal Assessment<small>30min · Required for first-time clients; fee redeemable toward first session</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Underarms<small>15min</small></span><span class="pr">R350</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Full Arm<small>30min</small></span><span class="pr">R900</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Half Arm<small>15min</small></span><span class="pr">R600</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Full Leg<small>1h</small></span><span class="pr">R1 900</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">3/4 Legs<small>45min</small></span><span class="pr">R1 750</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Half Leg<small>30min</small></span><span class="pr">R1 550</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Shoulders<small>15min</small></span><span class="pr">R500</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Full Chest &amp; Stomach<small>45min</small></span><span class="pr">R1 650</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Stomach<small>30min</small></span><span class="pr">R850</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Chest<small>30min</small></span><span class="pr">R950</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Full Back<small>45min</small></span><span class="pr">R1 600</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Half Back<small>30min</small></span><span class="pr">R950</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Shave Lines<small>15min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Full Beard<small>30min · Includes neck</small></span><span class="pr">R500</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Beard (excl. neck)<small>15min</small></span><span class="pr">R350</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Sideburns<small>15min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="gents"><span class="nm">Unibrow<small>10min</small></span><span class="pr">R100</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="epil"><summary><span class="gt">Epilfree Treatment</span><span class="cnt" data-total="26">26</span></summary><ul class="rows"><li class="row" data-cat="epil"><span class="nm">Epilfree Hair Removal Assessment<small>30min · Fee redeemable toward first treatment</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Brows<small>30min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Lip<small>30min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Chin<small>30min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Brows &amp; Lip<small>30min</small></span><span class="pr">R280</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Brows &amp; Chin<small>30min</small></span><span class="pr">R280</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Lip &amp; Chin<small>30min</small></span><span class="pr">R280</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Chin, Lip &amp; Brows<small>30min</small></span><span class="pr">R400</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Sideburns &amp; Cheeks<small>30min</small></span><span class="pr">R350</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Full Face<small>45min</small></span><span class="pr">R500</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Neck<small>30min</small></span><span class="pr">R350</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Ears<small>30min</small></span><span class="pr">R150</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Underarms<small>30min</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Bikini Line<small>30min</small></span><span class="pr">R300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Brazilian<small>45min</small></span><span class="pr">R350</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Hollywood<small>45min</small></span><span class="pr">R400</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Half Arm<small>30min</small></span><span class="pr">R450</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Full Arm<small>30min</small></span><span class="pr">R750</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Half Leg<small>45min</small></span><span class="pr">R900</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">3/4 Leg<small>45min</small></span><span class="pr">R1 000</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Full Leg<small>1h</small></span><span class="pr">R1 100</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Chest<small>45min</small></span><span class="pr">R750</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Stomach<small>45min</small></span><span class="pr">R750</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Full Back<small>45min</small></span><span class="pr">R1 300</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Hands &amp; Fingers<small>30min</small></span><span class="pr">R200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="epil"><span class="nm">Feet &amp; Toes<small>30min</small></span><span class="pr">R200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="wax"><summary><span class="gt">Waxing</span><span class="cnt" data-total="12">12</span></summary><ul class="rows"><li class="row" data-cat="wax"><span class="nm">Lip Wax<small>10min</small></span><span class="pr">R110</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Chin Wax<small>10min</small></span><span class="pr">R110</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Brows, Lip &amp; Chin Wax<small>20min</small></span><span class="pr">R370</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Brows &amp; Lip Wax<small>20min</small></span><span class="pr">R260</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Brows &amp; Chin Wax<small>20min</small></span><span class="pr">R260</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Lip &amp; Chin Wax<small>15min</small></span><span class="pr">R220</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Full Face Wax<small>30min</small></span><span class="pr">R420</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Underarms<small>10min</small></span><span class="pr">R200</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Full Arm<small>20min</small></span><span class="pr">R350</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Half Arm<small>15min</small></span><span class="pr">R280</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Full Leg<small>45min</small></span><span class="pr">R450</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="wax"><span class="nm">Half Leg<small>30min</small></span><span class="pr">R330</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+<details class="grp" data-cat="botox"><summary><span class="gt">Botulinum Toxin</span><span class="cnt" data-total="8">8</span></summary><ul class="rows"><li class="row" data-cat="botox"><span class="nm">Frown Lines - Botox<small>1h · From R80 per unit; R500 deposit. Final price depends on units</small></span><span class="pr">R60+</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="botox"><span class="nm">Forehead Lines - Botox<small>1h · From R80 per unit; R500 deposit. Final price depends on units</small></span><span class="pr">R60+</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="botox"><span class="nm">Eyebrow Lift - Botox<small>1h · From R80 per unit; R500 deposit. Final price depends on units</small></span><span class="pr">R60+</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="botox"><span class="nm">Crows Feet - Botox<small>1h · From R80 per unit; R500 deposit. Final price depends on units</small></span><span class="pr">R60+</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="botox"><span class="nm">DAO / Mouth Depressor - Botox<small>1h · From R80 per unit; R500 deposit. Final price depends on units</small></span><span class="pr">R60+</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="botox"><span class="nm">Masseter / Jaw Clenching - Botox<small>1h · From R80 per unit; R500 deposit. Final price depends on units</small></span><span class="pr">R60+</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="botox"><span class="nm">Nefertiti Lift - Botox<small>1h · From R80 per unit; R500 deposit. Final price depends on units</small></span><span class="pr">R60+</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li><li class="row" data-cat="botox"><span class="nm">Underarm - Axillary Hyperhidrosis - Botox<small>1h · From R80 per unit; R500 deposit. Final price depends on units</small></span><span class="pr">R60+</span><a class="bk" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book</a></li></ul></details>
+        <p class="none" id="none">No treatments match. Try another word or choose a different category.</p>
+      </div>
+      <p class="front"><b>Prices shown from the current Booksy service menu.</b> Each treatment has its own price and duration where listed. Select Book to open the matching Studio 48 booking page. Prices and availability can change; confirm the latest details when booking.</p>
+    </div>
+  </section>
+
+  <section class="block" id="trust">
+    <div class="wrap">
+      <div class="sh">
+        <div class="eyebrow">Treatment standards &amp; client trust</div>
+        <h2>Care you can trust.</h2>
+      </div>
+      <div class="trust">
+        <div class="tc"><div class="n">01</div><h3>Consultation first</h3><p>First-time laser hair removal clients begin with the listed assessment.</p></div>
+        <div class="tc"><div class="n">02</div><h3>Medical-grade hygiene</h3><p>Hygiene standards built for clinical treatments.</p></div>
+        <div class="tc"><div class="n">03</div><h3>Verified booking</h3><p>Book through Booksy, with live slots and confirmations.</p></div>
+      </div>
+      <div class="assess">
+        <div>
+          <div class="eyebrow">Laser hair removal</div>
+          <h2>R150 assessment, 30min.</h2>
+          <p>Begin with the Laser Hair Removal Assessment, then plan your sessions. Check Booksy for zone pricing and live availability.</p>
+        </div>
+        <a class="btn" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book an assessment</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="vgrid">
+        <div class="panel a">
+          <div class="eyebrow">Visit the studio</div>
+          <h2>Find us in Blairgowrie.</h2>
+          <div class="addr">48 Sussex Rd<span>Blairgowrie / Randburg, 2193, Johannesburg</span></div>
+          <p class="area">South Africa</p>
+          <div class="btns">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=48+Sussex+Rd+Blairgowrie+Randburg+2193+Johannesburg" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <a class="btn alt" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+          </div>
+        </div>
+        <div class="panel b">
+          <div class="eyebrow">Hours &amp; booking</div>
+          <h2>When to visit.</h2>
+          <ul class="hrs">
+            <li><b>Operating hours</b><span>Live and up to date on Booksy</span></li>
+            <li><b>Appointment slots</b><span>Shown by treatment on Booksy</span></li>
+          </ul>
+          <p class="hnote">Hours can vary by day. Please check Booksy for live daily operating hours and slot availability.</p>
+          <a class="btn sage" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">See slots &amp; book</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Studio 48</b> · 48 Sussex Rd, Blairgowrie / Randburg, 2193, Johannesburg</p>
+    <p>Concept preview by Senzo Phahlane. Details will be confirmed with the studio.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=48+Sussex+Rd+Blairgowrie+Randburg+2193+Johannesburg" target="_blank" rel="noopener noreferrer">Directions</a>
+  <a class="btn sage" href="https://booksy.com/en-za/14278_studio-48_brows-lashes_54221_johannesburg" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+</div>
+
+<script>
+/* Category pills + keyword filter for the treatment menu. */
+(function(){
+  var cat='all',q='';
+  var groups=[].slice.call(document.querySelectorAll('#menu .grp'));
+  var btns=[].slice.call(document.querySelectorAll('#cats button'));
+  var none=document.getElementById('none');
+  var tools=document.querySelector('#services .tools');
+  function apply(){
+    var shown=0;
+    groups.forEach(function(g){
+      var gOk=(cat==='all'||g.getAttribute('data-cat')===cat);
+      var rows=[].slice.call(g.querySelectorAll('.row'));
+      var n=0;
+      rows.forEach(function(r){
+        var ok=gOk&&(!q||r.textContent.toLowerCase().indexOf(q)>-1||g.querySelector('.gt').textContent.toLowerCase().indexOf(q)>-1);
+        r.hidden=!ok;if(ok)n++;
+      });
+      g.hidden=(n===0);
+      g.querySelector('.cnt').textContent=n;
+      if(n>0){shown++;if(q)g.open=true}
+    });
+    none.style.display=shown?'none':'block';
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      cat=b.getAttribute('data-f');
+      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+      apply();
+      /* Start each newly selected category at the top of the filter controls. */
+      if(tools){tools.scrollIntoView({behavior:'smooth',block:'start'});}
+    });
+  });
+  document.getElementById('find').addEventListener('input',function(e){q=e.target.value.trim().toLowerCase();apply()});
+  /* open all groups on desktop; on phones keep only the first open */
+  try{
+    if(window.matchMedia&&window.matchMedia('(max-width:720px)').matches){
+      groups.forEach(function(g,i){g.open=(i===0)});
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
